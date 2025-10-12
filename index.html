@@ -12,6 +12,45 @@
     />
   </head>
   <body>
+    <div class="hamburger">
+  <img src="./Hamburger_icon.png" alt="menu" />
+</div>
+
+<div class="mobileMenu">
+  <div class="menuHeader">
+    <img src="./Group 155.png" class="menuLogo" alt="Company Logo" />
+    <img src="./material-symbols_close-rounded.png" class="closeMenu" alt="close" />
+  </div>
+
+  <div class="menuItems">
+    <a href="#" class="menuItem">
+      <img src="./Home.png" alt="Home" />
+      <span>Home</span>
+    </a>
+
+    <a href="#" class="menuItem">
+      <img src="./AboutUs.png" alt="About Us" />
+      <span>About Us</span>
+    </a>
+
+    <a href="#" class="menuItem">
+      <img src="./OurServices.png" alt="Our Services" />
+      <span>Our Services</span>
+    </a>
+
+    <a href="#" class="menuItem">
+      <img src="./Pricing.png" alt="Pricing" />
+      <span>Pricing</span>
+    </a>
+
+    <a href="#" class="menuItem">
+      <img src="./FAQ.png" alt="FAQ" />
+      <span>FAQ</span>
+    </a>
+  </div>
+
+  <button class="contactMenuBtn">CONTACT US</button>
+</div>
     <div class="headerPart">
       <div>
         <img src="./Group 155.png" class="logo" />
@@ -139,4 +178,17 @@
       </div>
     </div>
   </body>
+  <script>
+  const hamburger = document.querySelector('.hamburger');
+  const mobileMenu = document.querySelector('.mobileMenu');
+  const closeMenu = document.querySelector('.closeMenu');
+
+  hamburger.addEventListener('click', () => {
+    mobileMenu.classList.add('active');
+  });
+
+  closeMenu.addEventListener('click', () => {
+    mobileMenu.classList.remove('active');
+  });
+</script>
 </html>
